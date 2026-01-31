@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776387075364",
+    "project_id": "alumni-networking-hub-a3b98",
+    "storage_bucket": "alumni-networking-hub-a3b98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776387075364:android:1c908ed8ebdeee498867b1",
+        "android_client_info": {
+          "package_name": "com.example.alumni_networking_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoEDYXE-lbZJh3F--ARVqmEY6Wq63bvK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
